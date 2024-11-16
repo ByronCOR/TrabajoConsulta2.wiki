@@ -11,6 +11,9 @@ La función integracion toma cinco parámetros Double
 
 
 # 2. Aproxima el valor de las siguientes integrales definidas usando la función integracion creada en el paso 1.
-## 1.$$\int_{3}^{5} (-x^2 + 8x - 12) \, dx \approx 7.33$$
+## 1.
+$$
+\int_{3}^{5} (-x^2 + 8x - 12) \, dx \approx 7.33
+$$
 
 
