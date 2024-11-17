@@ -141,7 +141,7 @@ val intervalo:(Double,Double)=>Double = (a:Double,b:Double)=>(a+b)/2
 val x0:Double= ejer1(intervalo_inf)
 val x1:Double= ejer1(intervalo(intervalo_inf,intervalo_sup))
 val x2:Double= ejer1(intervalo_sup)
-```
+
 def integracion(a:Double,b:Double,x0:Double,x1:Double,x2:Double):Double =
 {(b-a)*((x0+(4*x1)+x2)/6)}
 val solucion:Double = integracion(intervalo_inf,intervalo_sup,x0,x1,x2)
