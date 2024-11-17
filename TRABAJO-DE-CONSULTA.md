@@ -145,5 +145,6 @@ val x2:Double= ejer1(intervalo_sup)
 def integracion(a:Double,b:Double,x0:Double,x1:Double,x2:Double):Double =
 {(b-a)*((x0+(4*x1)+x2)/6)}
 val solucion:Double = integracion(intervalo_inf,intervalo_sup,x0,x1,x2)
-
 ```
+# 3. Calcula el error que se presenta en cada aproximación. El error es igual al valor
+absoluto de la resta entre el valor esperado y el valor obtenido, así:
