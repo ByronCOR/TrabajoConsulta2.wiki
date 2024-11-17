@@ -92,10 +92,10 @@ $$
 \int_{1}^{2} \frac{2x + 1}{x^2 + x} \, dx \approx 1.09861
 $$
 ```scala
-def ejer1(n:Double):Double = n + 2*(n*n) − (n*n*n) + 5*(n*n*n*n)
+def ejer1(n:Double):Double = ((2*n) + 1)/((n*n) + n)
 
-val intervalo_inf:Double = -1
-val intervalo_sup:Double = 1
+val intervalo_inf:Double = 1
+val intervalo_sup:Double = 2
 val intervalo:(Double,Double)=>Double = (a:Double,b:Double)=>(a+b)/2
 
 val x0:Double= ejer1(intervalo_inf)
