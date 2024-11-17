@@ -89,7 +89,7 @@ val solucion:Double = integracion(intervalo_inf,intervalo_sup,x0,x1,x2)
 ```
 ## 4.
 $$
-\int_{1}^{2} (2x + 1)/(x^2 − x)  \, dx \approx 3.333
+\int_{1}^{2} {2x + 1}{x^2 − x}  \, dx \approx 1.09861
 $$
 ```scala
 def ejer1(n:Double):Double = n + 2*(n*n) − (n*n*n) + 5*(n*n*n*n)
