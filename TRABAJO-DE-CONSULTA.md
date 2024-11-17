@@ -49,5 +49,9 @@ def integracion(a:Double,b:Double,x0:Double,x1:Double,x2:Double):Double =
   {(b-a)*((x0+(4*x1)+x2)/6)}
 val solucion:Double = integracion(intervalo_inf,intervalo_sup,x0,x1,x2)
 ```
+## 3.
+$$
+\int_{-1}^{1} (x + 2x^2 − x^3 + 5x^4)  \, dx \approx 3.333
+$$
 
 
