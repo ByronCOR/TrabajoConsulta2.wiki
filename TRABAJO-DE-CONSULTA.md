@@ -35,7 +35,7 @@ $$
 \int_{0}^{2} 3x^2 \, dx \approx 8
 $$
 ```scala
-def ejer1(n:Double):Double = 3*(n*n)
+def ejer2(n:Double):Double = 3*(n*n)
 
 val intervalo_inf:Double = 0
 val intervalo_sup:Double = 2
@@ -55,7 +55,7 @@ $$
 \int_{-1}^{1} (x + 2x^2 − x^3 + 5x^4)  \, dx \approx 3.333
 $$
 ```scala
-def ejer1(n:Double):Double = n + 2*(n*n) − (n*n*n) + 5*(n*n*n*n)
+def ejer3(n:Double):Double = n + 2*(n*n) − (n*n*n) + 5*(n*n*n*n)
 
 val intervalo_inf:Double = -1
 val intervalo_sup:Double = 1
@@ -74,7 +74,7 @@ $$
 \int_{1}^{2} \frac{2x + 1}{x^2 + x} \, dx \approx 1.09861
 $$
 ```scala
-def ejer1(n:Double):Double = ((2*n) + 1)/((n*n) + n)
+def ejer4(n:Double):Double = ((2*n) + 1)/((n*n) + n)
 
 val intervalo_inf:Double = 1
 val intervalo_sup:Double = 2
@@ -93,7 +93,7 @@ $$
 \int_{0}^{1} \frac{2x + 1}{x^2 + x}\, dx \approx 1.71828
 $$
 ```scala
-def ejer1(n:Double):Double = Math.exp(n)
+def ejer5(n:Double):Double = Math.exp(n)
 
 val intervalo_inf:Double = 0
 val intervalo_sup:Double = 1
@@ -112,7 +112,7 @@ $$
 \int_{2}^{3} \frac{1}{\sqrt{x-1}}\, dx \approx  0.828427
 $$
 ```scala
-def ejer1(n:Double):Double = 1/(Math.sqrt(n-1))
+def ejer6(n:Double):Double = 1/(Math.sqrt(n-1))
 
 val intervalo_inf:Double = 2
 val intervalo_sup:Double = 3
@@ -132,7 +132,7 @@ $$
 \int_{0}^{1} \frac{1}{1+x^2}\, dx \approx  0.785398
 $$
 ```scala
-def ejer1(n:Double):Double = 1/(1+(n*n))
+def ejer7(n:Double):Double = 1/(1+(n*n))
 
 val intervalo_inf:Double = 0
 val intervalo_sup:Double = 1
