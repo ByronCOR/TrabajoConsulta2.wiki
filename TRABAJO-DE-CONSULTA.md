@@ -90,7 +90,7 @@ val solucion:Double = integracion(intervalo_inf,intervalo_sup,x0,x1,x2)
 ```
 ## 5.
 $$
-\int_{0}^{1} e^x \, dx \approx 1.71828
+\int_{0}^{1} \frac{2x + 1}{x^2 + x}\, dx \approx 1.71828
 $$
 ```scala
 def ejer1(n:Double):Double = Math.exp(n)
@@ -107,5 +107,24 @@ def integracion(a:Double,b:Double,x0:Double,x1:Double,x2:Double):Double =
 {(b-a)*((x0+(4*x1)+x2)/6)}
 val solucion:Double = integracion(intervalo_inf,intervalo_sup,x0,x1,x2)
 ```
+## 6.
+$$
+\int_{0}^{1} \frac{1}{\sqrt{x-1}}\, dx \approx  0.828427
+$$
+```scala
+def ejer1(n:Double):Double = 1/(Math.sqrt(n-1))
 
+val intervalo_inf:Double = 2
+val intervalo_sup:Double = 3
+val intervalo:(Double,Double)=>Double = (a:Double,b:Double)=>(a+b)/2
+
+val x0:Double= ejer1(intervalo_inf)
+val x1:Double= ejer1(intervalo(intervalo_inf,intervalo_sup))
+val x2:Double= ejer1(intervalo_sup)
+
+def integracion(a:Double,b:Double,x0:Double,x1:Double,x2:Double):Double =
+{(b-a)*((x0+(4*x1)+x2)/6)}
+val solucion:Double = integracion(intervalo_inf,intervalo_sup,x0,x1,x2)
+
+```
 
