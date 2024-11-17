@@ -129,7 +129,7 @@ val solucion:Double = integracion(intervalo_inf,intervalo_sup,x0,x1,x2)
 ```
 ## 7.
 $$
-\int_{0}^{1} \frac{1}{1+x^2}}\, dx \approx  0.828427
+\int_{0}^{1} \frac{1}{1+x^2}\, dx \approx  0.785398
 $$
 ```scala
 def ejer1(n:Double):Double = 1/(1+(n*n))
