@@ -30,5 +30,9 @@ def integracion(a:Double,b:Double,x0:Double,x1:Double,x2:Double):Double =
   {(b-a)*((x0+(4*x1)+x2)/6)}
 val solucion:Double = integracion(intervalo_inf,intervalo_sup,x0,x1,x2)
 ```
+## 2.
+$$
+\int_{3}^{5} 3x^2 \, dx \approx 7.33
+$$
 
 
