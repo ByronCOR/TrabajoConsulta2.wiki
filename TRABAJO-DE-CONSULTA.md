@@ -148,6 +148,11 @@ val solucion:Double = integracion(intervalo_inf,intervalo_sup,x0,x1,x2)
 ```
 # 3. Calcula el error que se presenta en cada aproximación. El error es igual al valor absoluto de la resta entre el valor esperado y el valor obtenido, así:
 
+$$
+|valorEsperado − valorObtenido|
+$$
+# Para calcular el error, debes elaborar una función que haga el cálculo respectivo.
+
 ```scala
 def ejer1(n:Double):Double = -(n*n)+(8*n)-12
 def ejer2(n:Double):Double = 3*(n*n)
