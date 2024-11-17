@@ -32,7 +32,7 @@ val solucion:Double = integracion(intervalo_inf,intervalo_sup,x0,x1,x2)
 ```
 ## 2.
 $$
-\int_{3}^{5} 3x^2 \, dx \approx 7.33
+\int_{0}^{2} 3x^2 \, dx \approx 8
 $$
 
 
