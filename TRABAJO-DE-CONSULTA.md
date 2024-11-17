@@ -147,6 +147,7 @@ def integracion(a:Double,b:Double,x0:Double,x1:Double,x2:Double):Double =
 val solucion:Double = integracion(intervalo_inf,intervalo_sup,x0,x1,x2)
 ```
 # 3. Calcula el error que se presenta en cada aproximación. El error es igual al valor absoluto de la resta entre el valor esperado y el valor obtenido, así:
+
 ```scala
 def ejer1(n:Double):Double = -(n*n)+(8*n)-12
 def ejer2(n:Double):Double = 3*(n*n)
@@ -155,8 +156,7 @@ def ejer4(n:Double):Double = ((2*n) + 1)/((n*n) + n)
 def ejer5(n:Double):Double = Math.exp(n)
 def ejer6(n:Double):Double = 1/(Math.sqrt(n-1))
 def ejer7(n:Double):Double = 1/(1+(n*n))
-```
-```scala
+
 def funcion(ejer:Double=>Double,intervalo_inf:Double,intervalo_sup:Double):Double={
   val intervalo:(Double,Double)=>Double = (a:Double,b:Double)=>(a+b)/2
   val x0: Double = ejer(intervalo_inf)
@@ -169,9 +169,10 @@ def funcion(ejer:Double=>Double,intervalo_inf:Double,intervalo_sup:Double):Doubl
   val solucion: Double = integracion(intervalo_inf, intervalo_sup, x0, x1, x2)
   solucion
 }
-```
-```scala
-def error(valorEsperado:Double,valorObtenido:Double)=Math.abs(valorEsperado-valorObtenido)
+
+def error(valorEsperado:Double,valorObtenido:Double)={
+Math.abs(valorEsperado-valorObtenido)
+}
 
 val sol1: Double = funcion(ejer1, 3, 5)
 error(7.33,sol1)
