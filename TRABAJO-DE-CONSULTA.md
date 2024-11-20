@@ -154,25 +154,18 @@ $$
 # Para calcular el error, debes elaborar una función que haga el cálculo respectivo.
 
 ```scala
-def ejer1(n:Double):Double = -(n*n)+(8*n)-12
-def ejer2(n:Double):Double = 3*(n*n)
-def ejer3(n:Double):Double = n + 2*(n*n) - (n*n*n) + 5*(n*n*n*n)
-def ejer4(n:Double):Double = ((2*n) + 1)/((n*n) + n)
-def ejer5(n:Double):Double = Math.exp(n)
-def ejer6(n:Double):Double = 1/(Math.sqrt(n-1))
-def ejer7(n:Double):Double = 1/(1+(n*n))
+def f1(n:Double):Double = -(n*n)+(8*n)-12
+def f2(n:Double):Double = 3*(n*n)
+def f3(n:Double):Double = n + 2*(n*n) - (n*n*n) + 5*(n*n*n*n)
+def f4(n:Double):Double = ((2*n) + 1)/((n*n) + n)
+def f5(n:Double):Double = Math.exp(n)
+def f6(n:Double):Double = 1/(Math.sqrt(n-1))
+def f7(n:Double):Double = 1/(1+(n*n))
 
-def funcion(ejer:Double=>Double,intervalo_inf:Double,intervalo_sup:Double):Double={
-  val intervalo:(Double,Double)=>Double = (a:Double,b:Double)=>(a+b)/2
-  val x0: Double = ejer(intervalo_inf)
-  val x1: Double = ejer(intervalo(intervalo_inf, intervalo_sup))
-  val x2: Double = ejer(intervalo_sup)
+def integracion(f:Double=>Double,intervalo_inf:Double,intervalo_sup:Double):Double={
+  val intervalo:Double = (intervalo_inf + intervalo_sup)/2
 
-  def integracion(a: Double, b: Double, x0: Double, x1: Double, x2: Double): Double = {
-    (b - a) * ((x0 + (4 * x1) + x2) / 6)
-  }
-  val solucion: Double = integracion(intervalo_inf, intervalo_sup, x0, x1, x2)
-  solucion
+  val solucion: Double = (intervalo_sup - intervalo_inf) * (((f(intervalo_inf)+ (4 * f(intervalo)) + f(intervalo_sup))/6)
 }
 
 def error(valorEsperado:Double,valorObtenido:Double)={
