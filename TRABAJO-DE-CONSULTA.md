@@ -146,23 +146,23 @@ Math.abs(valorEsperado-valorObtenido)
 }
 
 val sol1: Double = integracion(f1, 3, 5)
-println(error(7.33,sol1))
+error(7.33,sol1)
 
 val sol2: Double = integracion(f2,0,2)
-println(error(8,sol2))
+error(8,sol2)
 
 val sol3: Double =integracion(f3,-1,1)
-println(error(3.333,sol3))
+error(3.333,sol3)
 
 val sol4: Double =integracion(f4,1,2)
-println(error(1.09861,sol4))
+error(1.09861,sol4)
 
 val sol5: Double =integracion(f5,0,1)
-println(error(1.71828,sol5))
+error(1.71828,sol5)
 
 val sol6: Double =integracion(f6,2,3)
-println(error(0.828427,sol6))
+error(0.828427,sol6)
 
 val sol7: Double =integracion(f7,0,1)
-println(error(0.785398,sol7))
+error(0.785398,sol7)
 ```
